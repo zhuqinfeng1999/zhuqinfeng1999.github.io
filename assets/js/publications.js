@@ -19,7 +19,7 @@
   }).join(', ');
 
   const firstLink = (publication) => {
-    const preferred = ['Journal', 'DOI', 'arXiv', 'Springer', 'Project', 'arXiv PDF', 'GitHub'];
+    const preferred = ['Journal', 'OpenReview', 'DOI', 'arXiv', 'Springer', 'Project', 'arXiv PDF', 'GitHub'];
     for (const label of preferred) if (publication.links[label]) return publication.links[label];
     return '/publications/';
   };

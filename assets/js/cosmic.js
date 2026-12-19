@@ -206,7 +206,7 @@
       { title: 'Publications Library', detail: 'Search, filter and copy BibTeX', href: '/publications/', type: 'Page' },
       { title: 'Projects', detail: 'Datasets, methods and research maps', href: '/projects/', type: 'Page' },
       { title: 'Embodied Intelligence Explorer', detail: 'Explore robotic arms, dexterous hands, VLA and world–action models', href: '/explorer/', type: 'Explorer' },
-      { title: 'CV / 简历 — English + 中文 · November 2026', detail: 'One PDF: English first, followed by Chinese', href: '/assets/docs/Qinfeng_Zhu_CV.pdf?v=20261112-bilingual', type: 'Document' }
+      { title: 'CV / 简历 — December 2026', detail: 'Academic CV · English · PDF', href: '/assets/docs/Qinfeng_Zhu_CV.pdf?v=20261219-f4b38907', type: 'Document' }
     ];
     let visible = [];
     let activeIndex = 0;
@@ -219,7 +219,7 @@
           detail: `${publication.year} · ${publication.venueShort}`,
           href: publication.links.Project || publication.links.Journal || publication.links.Springer || publication.links.DOI || publication.links.arXiv || publication.links['arXiv PDF'] || '/publications/',
           type: 'Paper',
-          search: [publication.title, publication.venue, publication.year, ...(publication.keywords || [])].join(' ')
+          search: [publication.title, publication.venue, publication.venueShort, publication.year, ...(publication.keywords || [])].join(' ')
         }));
         const projects = data.projects.map((project) => ({
           title: project.title,

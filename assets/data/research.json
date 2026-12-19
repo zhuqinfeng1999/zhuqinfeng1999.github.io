@@ -252,10 +252,10 @@
     },
     {
       "id": "panoped",
-      "year": 2026,
-      "venue": "arXiv",
-      "venueShort": "arXiv",
-      "type": "Preprint",
+      "year": 2027,
+      "venue": "International Conference on Learning Representations",
+      "venueShort": "ICLR",
+      "type": "Conference",
       "title": "PanoPed: Beyond Bounding Boxes for Sim-to-Real Panoramic Pedestrian Tracking",
       "authors": [
         {
@@ -287,13 +287,13 @@
         "Sextant"
       ],
       "links": {
-        "arXiv": "https://arxiv.org/abs/2610.08826",
-        "PDF": "https://arxiv.org/pdf/2610.08826",
+        "OpenReview": "https://openreview.net/forum?id=OtnEz5HCIB",
+        "PDF": "https://openreview.net/pdf?id=OtnEz5HCIB",
         "Project": "/PanoPed/",
         "GitHub": "https://github.com/zhuqinfeng1999/PanoPed"
       },
-      "bibtex": "@article{zhu2026panoped,\n  title={PanoPed: Beyond Bounding Boxes for Sim-to-Real Panoramic Pedestrian Tracking},\n  author={Zhu, Qinfeng and Zhao, Weiguang and Jiang, Yunxi and Nguyen, Anh and Fan, Lei},\n  journal={arXiv preprint arXiv:2610.08826},\n  year={2026},\n  eprint={2610.08826},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arXiv.2610.08826},\n  url={https://arxiv.org/abs/2610.08826}\n}",
-      "status": "Under review"
+      "bibtex": "@inproceedings{zhu2027panoped,\n  title={{PanoPed}: Beyond Bounding Boxes for Sim-to-Real Panoramic Pedestrian Tracking},\n  author={Zhu, Qinfeng and Zhao, Weiguang and Jiang, Yunxi and Nguyen, Anh and Fan, Lei},\n  booktitle={International Conference on Learning Representations},\n  year={2027},\n  url={https://openreview.net/forum?id=OtnEz5HCIB}\n}",
+      "status": "Accepted"
     },
     {
       "id": "semanticurban",
@@ -903,8 +903,8 @@
       "id": "panoped",
       "title": "PanoPed",
       "type": "Dataset",
-      "year": 2026,
-      "eyebrow": "Full-sphere pedestrian tracking",
+      "year": 2027,
+      "eyebrow": "ICLR · Panoramic tracking",
       "description": "Synthetic fixed and moving-camera panoramas, consented real scenes, and the Sextant query-conditioned localization readout.",
       "image": "/PanoPed/assets/images/gallery-auto.webp",
       "href": "/PanoPed/",
@@ -915,8 +915,8 @@
       ],
       "links": {
         "Project page": "/PanoPed/",
-        "arXiv": "https://arxiv.org/abs/2610.08826",
-        "PDF": "https://arxiv.org/pdf/2610.08826",
+        "OpenReview": "https://openreview.net/forum?id=OtnEz5HCIB",
+        "PDF": "https://openreview.net/pdf?id=OtnEz5HCIB",
         "GitHub": "https://github.com/zhuqinfeng1999/PanoPed",
         "Data access": "https://github.com/zhuqinfeng1999/PanoPed#download-datasets"
       }
@@ -1002,6 +1002,13 @@
     }
   ],
   "news": [
+    {
+      "date": "2027",
+      "label": "ICLR 2027",
+      "title": "PanoPed",
+      "text": "has been accepted at the International Conference on Learning Representations. The benchmark tests how well pedestrian trackers trained on simulated panoramas work in real scenes.",
+      "link": "/PanoPed/"
+    },
     {
       "date": "2026-11",
       "label": "NOV 2026",

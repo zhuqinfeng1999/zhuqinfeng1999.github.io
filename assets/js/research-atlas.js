@@ -20,6 +20,6 @@
     const fromHash=()=>activate(map.has(location.hash.slice(1))?location.hash.slice(1):data.domains[0].id);
     window.addEventListener('hashchange',fromHash);fromHash();
     const timeline=document.querySelector('[data-full-timeline]');
-    if(timeline)timeline.innerHTML=data.news.map(n=>'<article class="timeline-item reveal visible"><time datetime="'+escape(n.date)+'">'+escape(n.label)+'</time><span></span><p><strong>'+escape(n.title)+'</strong> '+escape(n.text)+'</p></article>').join('');
+    if(timeline)timeline.innerHTML=data.news.map(n=>'<article class="timeline-item reveal visible"><time datetime="'+escape(n.date)+'">'+escape(n.label)+'</time><span></span><p><strong>'+(n.link?'<a href="'+escape(n.link)+'">'+escape(n.title)+'</a>':escape(n.title))+'</strong> '+escape(n.text)+'</p></article>').join('');
   }).catch(error=>{stage.querySelector('[data-atlas-context]').innerHTML='<h2>Please refresh</h2><p>The research data could not be loaded.</p>';console.error(error);});
 })();
